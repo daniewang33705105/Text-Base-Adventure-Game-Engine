@@ -1,0 +1,32 @@
+Team DEV-P
+X Self
+T hair clippers
+N
+T modulo 2
+T thumb drive
+N
+u hair clippers
+T lamp
+E
+T key
+U modulo 2
+E
+T Algorithms book
+W
+N
+U Lamp
+W
+S
+Take Carrot
+N
+U Carrot
+N
+U Thumb drive
+E
+A 'Base Case'
+E
+L
+T Golden Ticket
+N
+L
+N
